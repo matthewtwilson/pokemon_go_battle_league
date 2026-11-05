@@ -11584,8 +11584,7 @@
       "ivStamina": 14
     },
     "league": 8000
-  }
-  ,
+  },
   {
     "name": "METANG",
     "stats": {
@@ -11595,8 +11594,7 @@
     },
     "league": 1500,
     "form": "shadow"
-  }
-  ,
+  },
   {
     "name": "METAGROSS",
     "stats": {
@@ -11606,8 +11604,7 @@
     },
     "league": 1500,
     "form": "shadow"
-  }
-  ,
+  },
   {
     "name": "METAGROSS",
     "stats": {
@@ -11617,8 +11614,7 @@
     },
     "league": 2500,
     "form": "shadow"
-  }
-  ,
+  },
   {
     "name": "METAGROSS",
     "stats": {
@@ -11628,8 +11624,17 @@
     },
     "league": 8000,
     "form": "shadow"
-  }
-  ,
+  },
+  {
+    "name": "METAGROSS",
+    "stats": {
+      "ivAttack": 12,
+      "ivDefense": 15,
+      "ivStamina": 13
+    },
+    "league": 8000,
+    "form": "shadow"
+  },
   {
     "name": "METAGROSS",
     "stats": {
@@ -11639,8 +11644,7 @@
     },
     "league": 8000,
     "form": "shadow"
-  }
-  ,
+  },
   {
     "name": "METAGROSS",
     "stats": {
@@ -11650,36 +11654,23 @@
     },
     "league": 8000,
     "form": "shadow"
-  }
-  ,
+  },
   {
     "name": "METAGROSS",
     "stats": {
-      "ivAttack": 10,
-      "ivDefense": 15,
-      "ivStamina": 12
-    },
-    "league": 8000,
-    "form": "shadow"
-  }
-  ,
-  {
-    "name": "METAGROSS",
-    "stats": {
-      "ivAttack": 11,
-      "ivDefense": 12,
-      "ivStamina": 13
-    },
-    "league": 8000,
-    "form": "shadow"
-  }
-  ,
-  {
-    "name": "METAGROSS",
-    "stats": {
-      "ivAttack": 6,
-      "ivDefense": 13,
+      "ivAttack": 14,
+      "ivDefense": 8,
       "ivStamina": 15
+    },
+    "league": 8000,
+    "form": "shadow"
+  },
+  {
+    "name": "METAGROSS",
+    "stats": {
+      "ivAttack": 14,
+      "ivDefense": 12,
+      "ivStamina": 12
     },
     "league": 8000,
     "form": "shadow"
