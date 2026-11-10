@@ -7489,18 +7489,16 @@
       "ivStamina": 15
     },
     "league": 8000
-  }
-  ,
+  },
   {
     "name": "VOLTORB",
     "stats": {
-      "ivAttack": 9,
-      "ivDefense": 3,
-      "ivStamina": 13
+      "ivAttack": 3,
+      "ivDefense": 13,
+      "ivStamina": 7
     },
     "league": 500
-  }
-  ,
+  },
   {
     "name": "ELECTRODE",
     "stats": {
@@ -7509,8 +7507,7 @@
       "ivStamina": 15
     },
     "league": 1500
-  }
-  ,
+  },
   {
     "name": "ELECTRODE",
     "stats": {
@@ -7519,8 +7516,7 @@
       "ivStamina": 15
     },
     "league": 8000
-  }
-  ,
+  },
   {
     "name": "VOLTORB",
     "stats": {
@@ -7530,8 +7526,7 @@
     },
     "league": 500,
     "form": "shadow"
-  }
-  ,
+  },
   {
     "name": "ELECTRODE",
     "stats": {
@@ -7541,8 +7536,7 @@
     },
     "league": 1500,
     "form": "shadow"
-  }
-  ,
+  },
   {
     "name": "ELECTRODE",
     "stats": {
@@ -7552,8 +7546,7 @@
     },
     "league": 8000,
     "form": "shadow"
-  }
-  ,
+  },
   {
     "name": "VOLTORB_HISUIAN",
     "stats": {
@@ -7562,8 +7555,7 @@
       "ivStamina": 10
     },
     "league": 500
-  }
-  ,
+  },
   {
     "name": "ELECTRODE_HISUIAN",
     "stats": {
@@ -7572,8 +7564,7 @@
       "ivStamina": 12
     },
     "league": 1500
-  }
-  ,
+  },
   {
     "name": "ELECTRODE_HISUIAN",
     "stats": {
@@ -7582,8 +7573,7 @@
       "ivStamina": 14
     },
     "league": 8000
-  }
-  ,
+  },
   {
     "name": "GROWLITHE",
     "stats": {
