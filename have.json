@@ -17432,9 +17432,9 @@
   {
     "name": "ZIGZAGOON",
     "stats": {
-      "ivAttack": 10,
-      "ivDefense": 10,
-      "ivStamina": 11
+      "ivAttack": 5,
+      "ivDefense": 13,
+      "ivStamina": 12
     },
     "league": 500
   },
