@@ -25203,8 +25203,8 @@
   {
     "name": "NACLI",
     "stats": {
-      "ivAttack": 10,
-      "ivDefense": 14,
+      "ivAttack": 5,
+      "ivDefense": 13,
       "ivStamina": 15
     },
     "league": 500
