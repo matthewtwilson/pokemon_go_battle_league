@@ -3517,9 +3517,9 @@
   {
     "name": "GROVYLE",
     "stats": {
-      "ivAttack": 5,
-      "ivDefense": 14,
-      "ivStamina": 14
+      "ivAttack": 4,
+      "ivDefense": 13,
+      "ivStamina": 13
     },
     "league": 1500
   },
