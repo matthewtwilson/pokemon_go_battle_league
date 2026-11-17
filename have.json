@@ -2812,7 +2812,7 @@
     "name": "SUNFLORA",
     "stats": {
       "ivAttack": 1,
-      "ivDefense": 12,
+      "ivDefense": 13,
       "ivStamina": 15
     },
     "league": 1500
@@ -23969,9 +23969,9 @@
   {
     "name": "MEOWSCARADA",
     "stats": {
-      "ivAttack": 0,
-      "ivDefense": 9,
-      "ivStamina": 7
+      "ivAttack": 1,
+      "ivDefense": 12,
+      "ivStamina": 11
     },
     "league": 1500
   },
@@ -24006,15 +24006,6 @@
     "name": "MEOWSCARADA",
     "stats": {
       "ivAttack": 15,
-      "ivDefense": 12,
-      "ivStamina": 15
-    },
-    "league": 8000
-  },
-  {
-    "name": "MEOWSCARADA",
-    "stats": {
-      "ivAttack": 12,
       "ivDefense": 15,
       "ivStamina": 14
     },
@@ -24023,18 +24014,27 @@
   {
     "name": "MEOWSCARADA",
     "stats": {
-      "ivAttack": 12,
-      "ivDefense": 14,
-      "ivStamina": 14
+      "ivAttack": 13,
+      "ivDefense": 15,
+      "ivStamina": 15
     },
     "league": 8000
   },
   {
     "name": "MEOWSCARADA",
     "stats": {
-      "ivAttack": 0,
-      "ivDefense": 0,
-      "ivStamina": 0
+      "ivAttack": 14,
+      "ivDefense": 13,
+      "ivStamina": 15
+    },
+    "league": 8000
+  },
+  {
+    "name": "MEOWSCARADA",
+    "stats": {
+      "ivAttack": 14,
+      "ivDefense": 15,
+      "ivStamina": 13
     },
     "league": 8000
   },
