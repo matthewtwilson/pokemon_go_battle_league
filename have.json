@@ -26022,6 +26022,78 @@
       "ivStamina": 15
     },
     "league": 8000
+  },
+  {
+    "name": "MINIOR_GREEN",
+    "stats": {
+      "ivAttack": 10,
+      "ivDefense": 13,
+      "ivStamina": 11
+    },
+    "league": 500
+  },
+  {
+    "name": "MINIOR_GREEN",
+    "stats": {
+      "ivAttack": 7,
+      "ivDefense": 4,
+      "ivStamina": 15
+    },
+    "league": 1500
+  },
+  {
+    "name": "MINIOR_GREEN",
+    "stats": {
+      "ivAttack": 15,
+      "ivDefense": 14,
+      "ivStamina": 7
+    },
+    "league": 2500
+  },
+  {
+    "name": "MINIOR_GREEN",
+    "stats": {
+      "ivAttack": 13,
+      "ivDefense": 5,
+      "ivStamina": 15
+    },
+    "league": 8000
+  },
+  {
+    "name": "MINIOR_YELLOW",
+    "stats": {
+      "ivAttack": 6,
+      "ivDefense": 14,
+      "ivStamina": 6
+    },
+    "league": 500
+  },
+  {
+    "name": "MINIOR_YELLOW",
+    "stats": {
+      "ivAttack": 0,
+      "ivDefense": 15,
+      "ivStamina": 1
+    },
+    "league": 1500
+  },
+  {
+    "name": "MINIOR_YELLOW",
+    "stats": {
+      "ivAttack": 4,
+      "ivDefense": 15,
+      "ivStamina": 13
+    },
+    "league": 2500
+  },
+  {
+    "name": "MINIOR_YELLOW",
+    "stats": {
+      "ivAttack": 7,
+      "ivDefense": 14,
+      "ivStamina": 6
+    },
+    "league": 8000
   }
   ],
   "version": 0
