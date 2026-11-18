@@ -26094,6 +26094,52 @@
       "ivStamina": 6
     },
     "league": 8000
+  },
+  {
+    "name": "PASSIMIAN",
+    "stats": {
+      "ivAttack": 15,
+      "ivDefense": 0,
+      "ivStamina": 0
+    },
+    "league": 500
+  },
+  {
+    "name": "PASSIMIAN",
+    "stats": {
+      "ivAttack": 0,
+      "ivDefense": 7,
+      "ivStamina": 8
+    },
+    "league": 1500
+  },
+  {
+    "name": "PASSIMIAN",
+    "stats": {
+      "ivAttack": 3,
+      "ivDefense": 7,
+      "ivStamina": 11
+    },
+    "league": 2500
+  },
+  {
+    "name": "PASSIMIAN",
+    "stats": {
+      "ivAttack": 14,
+      "ivDefense": 13,
+      "ivStamina": 15
+    },
+    "league": 8000
+  },
+  {
+    "name": "PASSIMIAN",
+    "stats": {
+      "ivAttack": 11,
+      "ivDefense": 10,
+      "ivStamina": 12
+    },
+    "league": 8000,
+    "form": "dynamax"
   }
   ],
   "version": 0
