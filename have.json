@@ -6739,18 +6739,18 @@
   {
     "name": "IGGLYBUFF",
     "stats": {
-      "ivAttack": 15,
-      "ivDefense": 0,
-      "ivStamina": 0
+      "ivAttack": 11,
+      "ivDefense": 15,
+      "ivStamina": 12
     },
     "league": 500
   },
   {
     "name": "JIGGLYPUFF",
     "stats": {
-      "ivAttack": 15,
-      "ivDefense": 0,
-      "ivStamina": 0
+      "ivAttack": 1,
+      "ivDefense": 13,
+      "ivStamina": 4
     },
     "league": 500
   },
