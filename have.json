@@ -19507,8 +19507,7 @@
       "ivStamina": 15
     },
     "league": 1500
-  }
-  ,
+  },
   {
     "name": "RUNERIGUS",
     "stats": {
@@ -19517,18 +19516,16 @@
       "ivStamina": 15
     },
     "league": 2500
-  }
-  ,
+  },
   {
     "name": "RUNERIGUS",
     "stats": {
       "ivAttack": 14,
-      "ivDefense": 14,
-      "ivStamina": 13
+      "ivDefense": 12,
+      "ivStamina": 15
     },
     "league": 8000
-  }
-  ,
+  },
   {
     "name": "MOTHIM",
     "stats": {
