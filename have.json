@@ -3598,9 +3598,9 @@
   {
     "name": "SCEPTILE",
     "stats": {
-      "ivAttack": 12,
-      "ivDefense": 12,
-      "ivStamina": 15
+      "ivAttack": 11,
+      "ivDefense": 14,
+      "ivStamina": 14
     },
     "league": 8000
   },
@@ -25434,45 +25434,90 @@
   {
     "name": "FRIGIBAX",
     "stats": {
-      "ivAttack": 15,
-      "ivDefense": 0,
-      "ivStamina": 0
+      "ivAttack": 0,
+      "ivDefense": 15,
+      "ivStamina": 12
     },
     "league": 500
   },
   {
     "name": "ARCTIBAX",
     "stats": {
+      "ivAttack": 0,
+      "ivDefense": 9,
+      "ivStamina": 12
+    },
+    "league": 1500
+  },
+  {
+    "name": "BAXCALIBUR",
+    "stats": {
       "ivAttack": 2,
       "ivDefense": 15,
-      "ivStamina": 9
+      "ivStamina": 15
     },
     "league": 1500
   },
   {
     "name": "BAXCALIBUR",
     "stats": {
-      "ivAttack": 15,
-      "ivDefense": 0,
-      "ivStamina": 0
-    },
-    "league": 1500
-  },
-  {
-    "name": "BAXCALIBUR",
-    "stats": {
-      "ivAttack": 15,
-      "ivDefense": 0,
-      "ivStamina": 0
+      "ivAttack": 7,
+      "ivDefense": 13,
+      "ivStamina": 15
     },
     "league": 2500
   },
   {
     "name": "BAXCALIBUR",
     "stats": {
-      "ivAttack": 0,
-      "ivDefense": 0,
-      "ivStamina": 0
+      "ivAttack": 15,
+      "ivDefense": 14,
+      "ivStamina": 15
+    },
+    "league": 8000
+  },
+  {
+    "name": "BAXCALIBUR",
+    "stats": {
+      "ivAttack": 13,
+      "ivDefense": 15,
+      "ivStamina": 14
+    },
+    "league": 8000
+  },
+  {
+    "name": "BAXCALIBUR",
+    "stats": {
+      "ivAttack": 12,
+      "ivDefense": 15,
+      "ivStamina": 15
+    },
+    "league": 8000
+  },
+  {
+    "name": "BAXCALIBUR",
+    "stats": {
+      "ivAttack": 14,
+      "ivDefense": 15,
+      "ivStamina": 13
+    },
+    "league": 8000
+  },
+  {
+    "name": "BAXCALIBUR",
+    "stats": {
+      "ivAttack": 14,
+      "ivDefense": 14,
+      "ivStamina": 14
+    },
+    "league": 8000
+  },
+  {
+    "name": "BAXCALIBUR",
+    "stats": {
+      "ivAttack": 14,
+      "ivDefense": 14,
+      "ivStamina": 14
     },
     "league": 8000
   },
